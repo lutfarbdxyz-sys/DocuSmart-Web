@@ -1,0 +1,11 @@
+node_modules
+dist
+*.local
+.vercel
+# test artifacts (generated PDFs/images) and private sample documents
+test-output/
+samples/private/
+
+# images derived from customer documents — never commit
+docs/**/*.jpg
+docs/**/*.png
